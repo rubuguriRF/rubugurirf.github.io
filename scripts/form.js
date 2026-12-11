@@ -1,4 +1,4 @@
-/*const form = document.getElementById('contactForm');
+const form = document.getElementById('contactForm');
 const result = document.getElementById('result');
 
 form.addEventListener('submit', function (e) {
@@ -9,8 +9,8 @@ form.addEventListener('submit', function (e) {
 
     result.innerHTML = "Sending...";
 
-    fetch('https://web3forms.com', {
-        method: 'POST',
+    fetch(form.action, {
+        method: form.method,
         headers: {
             'Content-Type': 'application/json',
             'Accept': 'application/json'
@@ -31,4 +31,4 @@ form.addEventListener('submit', function (e) {
             console.log(error);
             result.innerHTML = "Something went wrong!";
         });
-});*/
+});
